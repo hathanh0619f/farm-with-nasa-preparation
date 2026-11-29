@@ -5,7 +5,7 @@
 - Kiểm tra hiển thị tile `NASA GIBS` trên `Leaflet`.
 
 ## Việc đầu tiên trong giờ thi
-- Dựng `index.html`, `styles.css`, `app.js` gắn với `sim-core.js`.
+- Dựng `index.html` (Trang chủ giới thiệu song ngữ), `game.html` (màn chơi 4 bước mở tab mới), `styles.css`, `app.js` gắn với `sim-core.js`.
 - Cài đặt nút chuyển ngôn ngữ **VI / EN**, `localStorage` cache khi gọi `NASA POWER` live, và cơ chế fallback mượt sang `regions.json`.
 
 ## Tiêu chí nghiệm thu
