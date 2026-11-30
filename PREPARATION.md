@@ -8,7 +8,7 @@
 - [ ] Chạy kiểm tra tự động trong [practice-power-check/](practice-power-check/README.md).
 
 ## 2. Tài khoản & Quyền truy cập
-- [ ] Đăng nhập GitHub và kiểm tra quyền push vào repo sản phẩm (`terrapulse-farm-navigators`).
+- [ ] Đăng nhập GitHub và kiểm tra quyền push vào repo sản phẩm (`farm-with-nasa`).
 - [ ] Đăng ký tài khoản **NASA Earthdata Login** (`https://urs.earthdata.nasa.gov/`) phòng trường hợp cần tải thêm dữ liệu mẫu từ AppEEARS.
 - [ ] Thống nhất kênh lưu tài liệu/slide trình chiếu của nhóm.
 

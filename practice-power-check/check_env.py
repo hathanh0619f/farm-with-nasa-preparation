@@ -23,7 +23,7 @@ def main() -> None:
         "https://power.larc.nasa.gov/api/temporal/climatology/point"
         "?parameters=T2M,PRECTOTCORR&community=AG&longitude=105.78&latitude=10.03&format=JSON"
     )
-    req = urllib.request.Request(power_url, headers={"User-Agent": "TerraPulse-PrepCheck/1.0"})
+    req = urllib.request.Request(power_url, headers={"User-Agent": "Farm with NASA-PrepCheck/1.0"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         data = json.loads(resp.read().decode("utf-8"))
         t2m_ann = data["properties"]["parameter"]["T2M"]["ANN"]

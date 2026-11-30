@@ -2,7 +2,7 @@
 
 ## Mốc 0–2 giờ: Kickoff & Khóa Hợp đồng
 - Chạy kiểm tra công cụ trên tất cả máy thành viên (`practice-power-check/`).
-- Xác nhận repo sản phẩm `terrapulse-farm-navigators`, nhánh `main`, quyền push của từng người.
+- Xác nhận repo sản phẩm `farm-with-nasa`, nhánh `main`, quyền push của từng người.
 - Khóa schema JSON (`profiles.json`, `regions.json`) — không tự ý đổi tên trường sau giờ thứ 4.
 
 ## Mốc 2–16 giờ: Phát triển Song song 2 Nhánh

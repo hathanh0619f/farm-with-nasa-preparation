@@ -3,14 +3,14 @@
 > Dán file này vào đầu mỗi phiên chat mới với AI để tránh lệch hướng hoặc mất ngữ cảnh.
 
 ## 1. Dự án là gì?
-- **Tên game:** **TerraPulse: Farm Navigators**
+- **Tên game:** **Farm with NASA**
 - **Thử thách:** *NASA Farm Navigators: Using NASA Data Exploration in Agriculture* (NASA Space Apps).
-- **Ý tưởng hợp nhất:** Kết hợp lõi mô phỏng khoa học, định vị vị trí thực, bẫy giải đọc dữ liệu, dải bất định độ phân giải (`TerraPulse`) với hành trình chiến dịch 5 châu lục và công trình ứng phó thiên tai (`SAE1's special farm`).
+- **Ý tưởng hợp nhất:** Kết hợp lõi mô phỏng khoa học, định vị vị trí thực, bẫy giải đọc dữ liệu, dải bất định độ phân giải (`Farm with NASA`) với hành trình chiến dịch 5 châu lục và công trình ứng phó thiên tai (`SAE1's special farm`).
 - **Thông điệp cốt lõi:** Vệ tinh giúp quyết định nông nghiệp bền vững hơn, nhưng mọi bộ dữ liệu đều có giới hạn (độ phân giải thô, độ sâu đo, độ trễ, quan trắc ≠ dự báo).
 
 ## 2. Stack kỹ thuật đã chốt
-- **Workspace đồng bộ:** `terrapulse.code-workspace` mở song song cả hai repo trong Antigravity IDE (`GEMINI.md` ở repo sản phẩm tự nạp quy tắc đồng bộ).
-- **Repo sản phẩm:** `terrapulse-farm-navigators`
+- **Workspace đồng bộ:** `farm-with-nasa.code-workspace` mở song song cả hai repo trong Antigravity IDE (`GEMINI.md` ở repo sản phẩm tự nạp quy tắc đồng bộ).
+- **Repo sản phẩm:** `farm-with-nasa`
   - `frontend/`: Trang chủ giới thiệu song ngữ `index.html` (mở `game.html` ở tab mới) + game 4 bước `game.html` dùng HTML5 / CSS / ES Modules + Leaflet + NASA GIBS WMTS tiles + `sim-core.js` (chạy tĩnh 100%, deploy GitHub Pages).
   - `farm-nav/`: Python `farmnav` (lấy dữ liệu NASA POWER API, mô phỏng đối chứng, chạy unit test).
   - `qa/`: `verify_repo.py` đối chiếu tính toàn vẹn JSON và sự trùng khớp giữa Python (`engine.py`) và JS (`sim-core.js`).

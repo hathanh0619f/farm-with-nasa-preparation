@@ -1,8 +1,8 @@
 # Quy tắc Phối hợp Nhóm & Trợ lý AI
 
 1. **Tách biệt repo chuẩn bị và repo sản phẩm:**
-   - Repo này (`terrapulse-space-apps-preparation`) lưu kế hoạch, tài liệu nghiên cứu nguồn, phân vai và bài kiểm tra môi trường.
-   - Repo `terrapulse-farm-navigators` lưu mã nguồn chạy thật, dữ liệu JSON đã xác minh và bộ test QA.
+   - Repo này (`farm-with-nasa-preparation`) lưu kế hoạch, tài liệu nghiên cứu nguồn, phân vai và bài kiểm tra môi trường.
+   - Repo `farm-with-nasa` lưu mã nguồn chạy thật, dữ liệu JSON đã xác minh và bộ test QA.
 2. **Nguyên tắc trung thực khoa học (bắt buộc với cả người và AI):**
    - Không bịa số liệu thời tiết hay năng suất giả để lấp chỗ trống; dữ liệu thời tiết phải truy xuất từ `NASA POWER API` hoặc ghi rõ nguồn tham chiếu (ví dụ `FAO EcoCrop`).
    - Mọi công thức do nhóm xây dựng (GDD, cân bằng nước/đạm, dự báo mô phỏng có nhiễu, điểm phù hợp cây/con) phải gắn nhãn là **kết quả mô phỏng**, tuyệt đối không gán nhãn là dự báo của NASA.

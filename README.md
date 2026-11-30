@@ -1,9 +1,9 @@
-# Chuẩn bị NASA Space Apps — Dự án TerraPulse: Farm Navigators
+# Chuẩn bị NASA Space Apps — Dự án Farm with NASA
 
 **Tài liệu chuẩn bị, điều phối nhóm và rà soát khoa học trước & trong giờ thi** cho thử thách **[NASA Farm Navigators: Using NASA Data Exploration in Agriculture](https://www.spaceappschallenge.org/2025/challenges/nasa-farm-navigators-using-nasa-data-exploration-in-agriculture/)**.
 
-* **Repo sản phẩm chính:** `terrapulse-farm-navigators` (chứa web game `frontend/`, engine mô phỏng `farm-nav/`, schemas `contracts/`, và kiểm thử `qa/`).
-* **Repo chuẩn bị này (`terrapulse-space-apps-preparation`):** Chứa kế hoạch nhóm, bối cảnh nạp cho AI, rà soát dữ liệu NASA, phân vai 6 luồng việc, runbook giờ thi, kế hoạch hosting/bảo mật và script kiểm tra công cụ trước khi bước vào hackathon.
+* **Repo sản phẩm chính:** `farm-with-nasa` (chứa web game `frontend/`, engine mô phỏng `farm-nav/`, schemas `contracts/`, và kiểm thử `qa/`).
+* **Repo chuẩn bị này (`farm-with-nasa-preparation`):** Chứa kế hoạch nhóm, bối cảnh nạp cho AI, rà soát dữ liệu NASA, phân vai 6 luồng việc, runbook giờ thi, kế hoạch hosting/bảo mật và script kiểm tra công cụ trước khi bước vào hackathon.
 
 ---
 

@@ -1,4 +1,4 @@
-# Kế hoạch Nhóm — Dự án TerraPulse: Farm Navigators
+# Kế hoạch Nhóm — Dự án Farm with NASA
 
 ## 1. Mục tiêu sản phẩm
 Xây dựng một web game giáo dục dễ tiếp cận cho người không chuyên khoa học, sử dụng dữ liệu mở thật của NASA để mô phỏng **tưới tiêu, bón phân và quản lý vật nuôi** gắn với **bảo tồn tài nguyên và bền vững dài hạn**.

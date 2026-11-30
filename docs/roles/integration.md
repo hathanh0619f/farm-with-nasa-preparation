@@ -8,4 +8,4 @@
 ## Tiêu chí nghiệm thu
 - Mọi commit lên `main` đều pass `python qa/verify_repo.py`.
 - Link GitHub Pages hoạt động công khai, mở được cả `index.html` (Trang chủ) lẫn `game.html` (Game 4 bước), load được `profiles.json` và `regions.json`.
-- Quy tắc `GEMINI.md` và workspace `terrapulse.code-workspace` được giữ đồng bộ giữa 2 repo.
+- Quy tắc `GEMINI.md` và workspace `farm-with-nasa.code-workspace` được giữ đồng bộ giữa 2 repo.
