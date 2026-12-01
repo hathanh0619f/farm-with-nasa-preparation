@@ -1,6 +1,6 @@
 # HANDOFF — Thư mục Chuẩn bị (`farm-with-nasa-preparation`)
 
-> **Cập nhật đồng bộ v3.0 (SIRIUS — Farm with NASA):** Toàn bộ kiến trúc sản phẩm trong `../farm-with-nasa/` và tài liệu thiết kế `../FARM_WITH_NASA_THIET_KE_GAME_TOI_UU.docx` đã được đồng bộ hoàn chỉnh.
+> **Cập nhật đồng bộ v3.0 (Nhóm SIRIUS — Farm with NASA):** Toàn bộ kiến trúc sản phẩm của **Nhóm SIRIUS** trong `../farm-with-nasa/` và tài liệu thiết kế `../FARM_WITH_NASA_THIET_KE_GAME_TOI_UU.docx` đã được đồng bộ hoàn chỉnh.
 
 ## Tóm tắt phiên bản sản phẩm hoàn thiện (`farm-with-nasa/`)
 1. **Bản đồ Thế giới Vệ tinh Thực tế:** `Esri World Imagery` + `World Boundaries & Places` (tô rõ màu 5 vùng khí hậu toàn cầu ở `zoom 2–7`, phóng to `zoom 8–18` thấy rõ nhà cửa và thửa ruộng ngoài đời thật, kèm lớp dự phòng offline).
