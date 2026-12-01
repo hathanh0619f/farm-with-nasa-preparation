@@ -15,7 +15,7 @@ Xây dựng một web game giáo dục dễ tiếp cận cho người không chu
 | **Nên có** | Cỗ máy Thời gian Stress-Test 10 năm (2015–2024) + Cặp song sinh khí hậu + Song ngữ VI/EN | Đã chốt |
 | **Không làm** | Minigame chặt gỗ kiểu Minecraft tách rời, AR/VR, backend DB phức tạp, multiplayer | Loại bỏ |
 
-## 3. Lịch trình đề xuất (14 ngày hoặc nén thành 48h Hackathon)
+## 3. Lịch trình đề xuất (14 ngày — Hạn nộp chính thức: 22:00 ngày 06/12/2026, giờ Hà Nội)
 
 | Giai đoạn | Việc trọng tâm | Vai phụ trách |
 | :--- | :--- | :--- |

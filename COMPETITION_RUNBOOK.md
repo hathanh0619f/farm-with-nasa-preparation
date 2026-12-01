@@ -11,7 +11,7 @@
 - **Checkpoint giữa giờ:** Ghép `sim-core.js` với giao diện, chạy `python qa/verify_repo.py` kiểm tra khớp 100% với Python.
 
 ## Mốc 16–30 giờ: Đóng băng tính năng & Kiểm thử thực tế
-- **Feature Freeze** trước hạn nộp ít nhất 4–6 tiếng.
+- **Hạn nộp chính thức:** **22:00 ngày 06/12/2026 (10h tối 06/12/2026, giờ Hà Nội)** — **Feature Freeze** trước hạn nộp ít nhất 4–6 tiếng (trước 16:00–18:00 ngày 06/12/2026) và chốt thư mục Drive trước 20:00 ngày 06/12/2026.
 - Nhờ 3–5 người không thuộc nhóm chơi thử trong 3 phút xem có hiểu ngay mà không cần giải thích miệng không.
 - Kiểm tra tình huống ngắt mạng / chặn `power.larc.nasa.gov`: đảm bảo game tự fallback mượt sang `regions.json`.
 
