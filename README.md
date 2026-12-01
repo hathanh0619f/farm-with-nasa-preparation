@@ -2,8 +2,9 @@
 
 **Tài liệu chuẩn bị, điều phối nhóm và rà soát khoa học trước & trong giờ thi** cho thử thách **[NASA Farm Navigators: Using NASA Data Exploration in Agriculture](https://www.spaceappschallenge.org/2025/challenges/nasa-farm-navigators-using-nasa-data-exploration-in-agriculture/)**.
 
-* **Repo sản phẩm chính:** `farm-with-nasa` (chứa web game `frontend/`, engine mô phỏng `farm-nav/`, schemas `contracts/`, và kiểm thử `qa/`).
-* **Repo chuẩn bị này (`farm-with-nasa-preparation`):** Chứa kế hoạch nhóm, bối cảnh nạp cho AI, rà soát dữ liệu NASA, phân vai 6 luồng việc, runbook giờ thi, kế hoạch hosting/bảo mật và script kiểm tra công cụ trước khi bước vào hackathon.
+* **Repo sản phẩm chính:** [`farm-with-nasa`](https://github.com/hathanh0619f/farm-with-nasa) (Live 3D Web Game: [GitHub Pages](https://hathanh0619f.github.io/farm-with-nasa/) · [Quick Demo](https://hathanh0619f.github.io/farm-with-nasa/game.html?demo=1) · QA 8/8 pass).
+* **Repo chuẩn bị này (`farm-with-nasa-preparation`):** Chứa phân công 8 thành viên Nhóm 4 — SIRIUS, kế hoạch triển khai, bộ 4 tài liệu yêu cầu nộp bài & rubric chấm điểm, bản rà tài nguyên, công bố bản quyền ảnh/nhạc/mã, bối cảnh AI, runbook giờ thi và script kiểm tra công cụ.
+* **Hạn nộp học phần chính thức:** **22:00 ngày 06/12/2026 (giờ Hà Nội)** *(chốt kiểm tra Drive trước 20:00 ngày 06/12/2026)*.
 
 ---
 
@@ -28,7 +29,11 @@
 
 | Đường dẫn | Mục đích |
 | :--- | :--- |
-| `KE_HOACH_NHOM.md` | Mục tiêu, phạm vi (Bắt buộc / Nên có / Không làm), mô hình game hợp nhất & lịch trình |
+| `TEAM_ASSIGNMENT.md` | Bảng phân công 8 thành viên Nhóm 4 — SIRIUS, luồng phối hợp & liên kết tập trung |
+| `KE_HOACH_NHOM.md` | Mục tiêu, phạm vi (Bắt buộc / Nên có / Không làm), mô hình game hợp nhất & lịch trình (hạn 22:00 06/12/2026) |
+| `RESOURCE_AUDIT.md` | Bản rà soát toàn bộ tài nguyên NASA, thư viện đóng gói cục bộ & giới hạn khoa học |
+| `MEDIA_AND_LICENSE_RIGHTS.md` | Công bố quyền sử dụng mã nguồn MIT, ảnh, mô hình 3D, Web Audio, dữ liệu NASA/FAO/Esri & quy định không dùng logo NASA |
+| `docs/submission/` | Bộ hồ sơ nộp bài chính thức: `NASA_Project_Submission_Guide.pdf`, `Huong_dan_nop_va_trinh_bay.pdf`, `Timeline_cua_nhom_SIRIUS.pdf`, `NASA_Judging_and_Awards_Rubric_GV.pdf`, `KE_HOACH_FARM_WITH_NASA_SIRIUS.pdf`, `SUBMISSION_FORM_EN.md` |
 | `BOI_CANH_AI.md` | Prompt bối cảnh chuẩn cho trợ lý AI, kèm quy tắc trung thực khoa học |
 | `PREPARATION.md` · `COMPETITION_RUNBOOK.md` | Checklist trước giờ thi & kịch bản phối hợp từng mốc trong giờ thi |
 | `DATA_PREPARATION.md` · `FRONTEND_HANDOFF.md` | Rà soát API/bộ dữ liệu NASA & quy chuẩn dữ liệu trao đổi giữa Engine và Web UI |
