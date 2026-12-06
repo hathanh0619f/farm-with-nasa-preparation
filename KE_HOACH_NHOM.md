@@ -7,12 +7,12 @@ Xây dựng một web game giáo dục dễ tiếp cận cho người không chu
 
 | Mức độ | Hạng mục | Trạng thái thiết kế |
 | :--- | :--- | :--- |
-| **Bắt buộc (MVP)** | Bản đồ vệ tinh Esri lọc đất liền + Định vị GPS + 5 vùng khí hậu (`NASA POWER` Daily trực tiếp + fallback 20 năm) | Đã hoàn thành (v3.1) |
-| **Bắt buộc (MVP)** | Hai quy mô canh tác 3D riêng biệt: Nông hộ nhỏ (1.8 ha · 420 Xu · 450 m³) vs Trang trại lớn (57 ha · 500 Xu · 900 m³) | Đã hoàn thành (v3.1) |
-| **Bắt buộc (MVP)** | Vòng lặp theo tuần: GDD, ẩm vùng rễ, đạm rửa trôi, hữu cơ tuần hoàn, vật nuôi (0–6 đàn) vào chuồng mái đỏ khi THI cao | Đã hoàn thành (v3.1) |
-| **Bắt buộc (MVP)** | Chấm điểm 4 trụ cột + Đối chứng Canh tác truyền thống cùng mùa + Mini-Quiz phản tư NASA + Xuất PDF | Đã hoàn thành (v3.1) |
-| **Bắt buộc (MVP)** | Ảnh vệ tinh thật `NASA GIBS WMTS` + `MODIS 250 m vs HLS 30 m` (không lộ đáp án) + `Thăm đồng (±3%)` | Đã hoàn thành (v3.1) |
-| **Nên có** | Cỗ máy Thời gian Stress-Test 10 năm độc lập (2006–2015, có `ALLSKY_SFC_SW_DWN`) + Climate Twin + Song ngữ VI/EN + Sáng/Tối | Đã hoàn thành (v3.1) |
+| **Bắt buộc (MVP)** | Bản đồ vệ tinh Esri lọc đất liền + Định vị GPS + 5 vùng khí hậu (`NASA POWER` Daily trực tiếp + fallback 20 năm) | Đã hoàn thành |
+| **Bắt buộc (MVP)** | Hai quy mô canh tác 3D riêng biệt: Nông hộ nhỏ (1.8 ha · 420 Xu · 450 m³) vs Trang trại lớn (57 ha · 500 Xu · 900 m³) | Đã hoàn thành |
+| **Bắt buộc (MVP)** | Vòng lặp theo tuần: GDD, ẩm vùng rễ, đạm rửa trôi, hữu cơ tuần hoàn, vật nuôi (0–6 đàn) vào chuồng mái đỏ khi THI cao | Đã hoàn thành |
+| **Bắt buộc (MVP)** | Chấm điểm 4 trụ cột + Đối chứng Canh tác truyền thống cùng mùa + Mini-Quiz phản tư NASA + Xuất PDF | Đã hoàn thành |
+| **Bắt buộc (MVP)** | Ảnh vệ tinh thật `NASA GIBS WMTS` + `MODIS 250 m vs HLS 30 m` (không lộ đáp án) + `Thăm đồng (±3%)` | Đã hoàn thành |
+| **Nên có** | Cỗ máy Thời gian Stress-Test 10 năm độc lập (2006–2015, có `ALLSKY_SFC_SW_DWN`) + Climate Twin + Song ngữ VI/EN + Sáng/Tối | Đã hoàn thành |
 | **Không làm** | Minigame chặt gỗ kiểu Minecraft tách rời, AR/VR, backend DB phức tạp, multiplayer | Loại bỏ |
 
 ## 3. Lịch trình đề xuất (14 ngày — Hạn nộp chính thức: 22:00 ngày 06/12/2026, giờ Hà Nội)

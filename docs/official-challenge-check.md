@@ -4,7 +4,7 @@ Thử thách: **[NASA Farm Navigators: Using NASA Data Exploration in Agricultur
 
 ## 1. Đối chiếu các Yêu cầu Cốt lõi (Objectives)
 
-| Yêu cầu của đề | Cách Farm with NASA (v3.1) đáp ứng | Vị trí trong repo sản phẩm |
+| Yêu cầu của đề | Cách Farm with NASA đáp ứng | Vị trí trong repo sản phẩm |
 | :--- | :--- | :--- |
 | Game giáo dục dùng dữ liệu mở NASA | Dùng `NASA POWER` (API live Climatology + Daily & 2006–2025) và `NASA GIBS WMTS` (NDVI, GPM, SMAP) | `frontend/app.js`, `frontend/data/regions.json`, `frontend/data/daily_2006_2025.json` |
 | Mô phỏng tưới tiêu, bón phân, quản lý vật nuôi | Cả 3 hoạt động liên kết thành vòng tuần hoàn (cây ↔ vật nuôi có chuồng có mái ↔ phân hữu cơ) | `farm-nav/farmnav/engine.py`, `frontend/sim-core.js`, `frontend/farm-3d.js` |
