@@ -15,20 +15,23 @@ Xây dựng một web game giáo dục dễ tiếp cận cho người không chu
 | **Nên có** | Cỗ máy Thời gian Stress-Test 10 năm độc lập (2006–2015, có `ALLSKY_SFC_SW_DWN`) + Climate Twin + Song ngữ VI/EN + Sáng/Tối | Đã hoàn thành |
 | **Không làm** | Minigame chặt gỗ kiểu Minecraft tách rời, AR/VR, backend DB phức tạp, multiplayer | Loại bỏ |
 
-## 3. Lịch trình đề xuất (14 ngày — Hạn nộp chính thức: 22:00 ngày 06/12/2026, giờ Hà Nội)
+## 3. Lịch trình thực hiện Đồ án Cuối kỳ (2 tuần làm & nộp trước 22:00 ngày 06/12/2026, sau đó Thuyết trình)
 
-| Giai đoạn | Việc trọng tâm | Vai phụ trách |
+| Giai đoạn | Việc trọng tâm | Thành viên / Vai phụ trách |
 | :--- | :--- | :--- |
-| **Giai đoạn 1 (Chuẩn bị)** | Chốt nguồn NASA, hồ sơ cây/con FAO EcoCrop, kiểm tra POWER API & CORS | Sources + Backend/Data |
-| **Giai đoạn 2 (Lõi mô phỏng)** | Hoàn thiện `farmnav/` (Python), tải dữ liệu mẫu 2015–2024 cho 5 châu lục, viết unit test | Backend/Data + QA |
-| **Giai đoạn 3 (Giao diện Game)** | Dựng bản đồ Leaflet + GIBS, Hộ chiếu Khí hậu, ruộng 2.5D, bảng quyết định, bẫy dữ liệu | Frontend/UX + Integration |
-| **Giai đoạn 4 (Kiểm chứng & Nộp)** | Chạy `qa/verify_repo.py`, chơi thử 3–5 người ngoài nhóm, quay demo 3 phút, hoàn thiện docs | QA + Demo/Submission |
+| **Tuần 1 · Khởi động & Dữ liệu** | Chốt nguồn NASA (2006–2025), hồ sơ cây/con FAO EcoCrop, kiểm tra POWER API & CORS | Hoàng Mai, Quang Thanh, Nam Anh |
+| **Tuần 1 · Lõi mô phỏng & Khung FE** | Hoàn thiện `farmnav/` (Python), tải dữ liệu 10 trạm (2006–2025), dựng khung Web 3D & bản đồ Esri/GIBS | Nam Anh, Phương Thảo |
+| **Tuần 2 · Hoàn thiện & Tích hợp** | Ghép `sim-core.js`, hoàn thiện `index.html` (HUD video Ngày/Đêm, logo SIRIUS), `home.html` (8 ảnh thành viên, hướng dẫn EN), `data.html`, `api.html` | Phương Thảo, Hoàng Mai, Như Ý |
+| **Tuần 2 · Kiểm chứng, Hồ sơ & Thuyết trình** | Chạy `qa/verify_repo.py` (8/8 pass), test trình duyệt, hoàn thiện báo cáo PDF, slide, video demo & diễn tập thuyết trình | Cả nhóm (Ngọc Linh, Hoài Quyên, Minh Tú, Như Ý chủ trì hồ sơ) |
 
-## 4. Phân công 6 vai trò (không gắn cứng tên — điền khi chốt nhóm)
+## 4. Phân công chính thức 8 thành viên Nhóm 4 — SIRIUS
 
-1. **Sources & Agronomy:** Kiểm chứng ngưỡng `FAO EcoCrop`, `THI`, giá nông sản, công bố giới hạn dữ liệu & nguyên tắc FAIR/CARE.
-2. **Backend & Data Pipeline:** Vận hành `fetch_sample_data.py`, hoàn thiện `farmnav/`, kiểm soát cache & fallback.
-3. **Frontend & UX:** Giao diện 4 bước, Leaflet + NASA GIBS, ruộng 2.5D, Từ điển Khoa học, song ngữ VI/EN.
-4. **Integration:** Giữ đồng bộ `engine.py` ↔ `sim-core.js`, quản lý nhánh Git và deploy GitHub Pages.
-5. **QA & Verification:** Chạy test tự động, kiểm tra sai số Python/JS, test kịch bản lỗi mạng/CORS.
-6. **Demo & Submission:** Viết kịch bản trình bày 5 tiêu chí NASA, quay video demo, chuẩn bị trang nộp Space Apps.
+Chi tiết đầu ra và luồng phối hợp của 8 thành viên được quản lý tại [TEAM_ASSIGNMENT.md](TEAM_ASSIGNMENT.md):
+1. **Nguyễn Nam Anh:** Backend & Logic (`farm-nav/farmnav/engine.py`, `contracts/`, đối chiếu QA 8/8).
+2. **Nguyễn Phương Thảo:** Frontend 3D, Tích hợp `sim-core.js`, QA & Deploy GitHub Pages.
+3. **Nguyễn Hoàng Mai:** Nguồn dữ liệu NASA, giới hạn mô hình & Video mở đầu (`intro_day.mp4`, `intro_night.mp4`).
+4. **Nguyễn Quang Thanh:** Kiểm chứng nguồn NASA, biến/đơn vị & test dữ liệu thật trên FE demo.
+5. **Vũ Nguyễn Ngọc Linh:** Tổng hợp báo cáo PDF, kịch bản thuyết trình tiếng Anh & hồ sơ nộp bài.
+6. **Đặng Hoài Quyên:** Thiết kế & xuất bản PowerPoint thuyết trình (`7–10 slide`).
+7. **Nguyễn Thị Minh Tú:** Dựng video giới thiệu sản phẩm (`30s–1p`) & điều phối nhận diện nhóm SIRIUS.
+8. **Nguyễn Trần Như Ý:** Thiết kế logo SIRIUS, tổng hợp ảnh minh họa & ghi nguồn đầy đủ.
