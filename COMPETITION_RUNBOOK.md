@@ -1,6 +1,6 @@
-# Lộ trình Triển khai Đồ án 2 Tuần & Thuyết trình (`COMPETITION_RUNBOOK.md`)
+# Lộ trình Triển khai Bài thi Giữa kỳ 2 Tuần & Thuyết trình (`COMPETITION_RUNBOOK.md`)
 
-> Bối cảnh thực tế: Đây là **đồ án cuối kỳ môn Giới thiệu Hàng không Vũ trụ** (thời gian làm & nộp **2 tuần**, hạn nộp **22:00 ngày 06/12/2026**, sau đó **thuyết trình trên lớp**), không phải hackathon thi trực tiếp 48 giờ. Do đó công việc được chia theo các mốc tuần song song, không tách "trước giờ thi / trong giờ thi".
+> Bối cảnh thực tế: Đây là **bài thi giữa kỳ môn Giới thiệu Hàng không Vũ trụ** (thời gian làm & nộp **2 tuần**, hạn nộp **22:00 ngày 06/12/2026**, sau đó **thuyết trình trên lớp**), không phải hackathon thi trực tiếp 48 giờ. Do đó công việc được chia theo các mốc tuần song song, không tách "trước giờ thi / trong giờ thi".
 
 ## Tuần 1 (Ngày 1–3): Khởi động, Phân công 8 thành viên & Khóa Hợp đồng Dữ liệu
 - Chạy kiểm tra công cụ trên máy thành viên (`practice-power-check/`).

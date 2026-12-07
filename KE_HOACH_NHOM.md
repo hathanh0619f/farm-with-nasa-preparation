@@ -15,7 +15,7 @@ Xây dựng một web game giáo dục dễ tiếp cận cho người không chu
 | **Nên có** | Cỗ máy Thời gian Stress-Test 10 năm độc lập (2006–2015, có `ALLSKY_SFC_SW_DWN`) + Climate Twin + Song ngữ VI/EN + Sáng/Tối | Đã hoàn thành |
 | **Không làm** | Minigame chặt gỗ kiểu Minecraft tách rời, AR/VR, backend DB phức tạp, multiplayer | Loại bỏ |
 
-## 3. Lịch trình thực hiện Đồ án Cuối kỳ (2 tuần làm & nộp trước 22:00 ngày 06/12/2026, sau đó Thuyết trình)
+## 3. Lịch trình thực hiện Bài thi Giữa kỳ (2 tuần làm & nộp trước 22:00 ngày 06/12/2026, sau đó Thuyết trình)
 
 | Giai đoạn | Việc trọng tâm | Thành viên / Vai phụ trách |
 | :--- | :--- | :--- |
